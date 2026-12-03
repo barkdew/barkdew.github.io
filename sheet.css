@@ -1,0 +1,46 @@
+.grid-fixed-table td,.waffle td {
+	overflow: hidden;
+	border: 1px var(--gm3-sys-color-outline-variant,#c4c7c5) solid;
+	border-color: color-mix(in sRGB,#000 15%,transparent);
+	border-width: 0 1px 1px 0;
+	vertical-align: bottom;
+	line-height: inherit;
+	background-color: var(--gm3-sys-color-surface,#fff);
+	padding: 0 3px;
+}
+
+.grid-fixed-table th,.waffle th {
+	font-weight: 400;
+	background: transparent;
+	text-align: center;
+	vertical-align: middle;
+	font-size: 8pt;
+	color: var(--gm3-sys-color-on-surface,#1f1f1f);
+	height: 23px;
+	border: solid 1px var(--gm3-sys-color-outline-variant,#c4c7c5);
+	border-width: 0 1px 1px 0;
+	overflow: hidden;
+	padding: 0;
+}
+
+.ritz .waffle a {
+	color: inherit;
+}
+
+.ritz .waffle .s0 {
+	background-color: #d9d9d9;
+	text-align: left;
+	font-weight: bold;
+	color: #000000;
+	white-space: nowrap;
+	padding: 2px 3px 2px 3px;
+}
+
+.ritz .waffle .s1 {
+	background-color: #ffffff;
+	text-align: left;
+	color: #000000;
+	vertical-align: middle;
+	white-space: nowrap;
+	padding: 2px 3px 2px 3px;
+}

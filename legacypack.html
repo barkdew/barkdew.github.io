@@ -7,11 +7,69 @@ div.lazy {
   text-align: center;
   line-height: 1.5;
 }
+h2.lazy {
+  text-align: center;
+}
 div.contain {
 	display: flex;
 	justify-content: center;
 	align-items: center;
 	gap: 5px;
+}
+.grid-fixed-table td,.waffle td {
+	overflow: hidden;
+	border: 1px #c4c7c5 solid;
+	border-color: #c0c0c0;
+	border-width: 0 1px 1px 0;
+	vertical-align: bottom;
+	line-height: inherit;
+	background-color: #fff;
+	padding: 0 3px;
+}
+
+.grid-fixed-table th,.waffle th {
+	font-weight: 400;
+	background: transparent;
+	text-align: center;
+	vertical-align: middle;
+	font-size: 8pt;
+	color: var(--gm3-sys-color-on-surface,#1f1f1f);
+	height: 23px;
+	border: solid 1px var(--gm3-sys-color-outline-variant,#c4c7c5);
+	border-width: 0 1px 1px 0;
+	overflow: hidden;
+	padding: 0;
+}
+
+.ritz .waffle a {
+	color: inherit;
+}
+
+.ritz .waffle .s0 {
+	background-color: #d9d9d9;
+	text-align: left;
+	font-weight: bold;
+	color: #000000;
+	white-space: nowrap;
+	padding: 2px 3px 2px 3px;
+}
+
+.ritz .waffle .s1 {
+	background-color: #ffffff;
+	text-align: left;
+	color: #000000;
+	vertical-align: middle;
+	white-space: nowrap;
+	padding: 2px 3px 2px 3px;
+}
+
+.ritz .waffle .s2 {
+	background-color: #f3f3f3;
+	text-align: left;
+	color: #000000;
+	vertical-align: middle;
+	white-space: nowrap;
+	padding: 2px 3px 2px 3px;
 }
 
 		
@@ -166,7 +224,14 @@ div.contain {
 				</form>
 				<b>Latest Version: v2.3 (2026-11-19)</b>
 			</div>
+			
 		</div>
+		
+	<h2 class="lazy">Update History</h2>
+	<div class="contain">
+	<!-- Giant block of code imported from Google Sheets -->
 	
-
+	<div class="ritz grid-container" dir="ltr"><table class="waffle grid-minimized" cellspacing="0" cellpadding="0"><thead><tr><th class="row-header freezebar-vertical-handle"></th><th id="0C0" style="width:55px;">A</th><th id="0C1" style="width:89px;">B</th><th id="0C2" style="width:193px;">C</th><th id="0C3" style="width:731px;">D</th></tr></thead><tbody><tr><th id="0R0"><div>1</div></th><td class="s0">Version</td><td class="s0">Release date</td><td class="s0">Packs updated</td><td class="s0">Changelog</td></tr><tr><th style="height:3px;" class="freezebar-cell freezebar-horizontal-handle"></th><td class="freezebar-cell"></td><td class="freezebar-cell"></td><td class="freezebar-cell"></td><td class="freezebar-cell"></td></tr><tr><th id="0R1"><div>2</div></th><td class="s1">v2.3.3</td><td class="s1">2026-11-28</td><td class="s1">CORE<br>MKW Hack Pack v3<br>MKW Hack Pack v5 Open Beta<br>MKW Hack Pack v5</td><td class="s1">Reverted &quot;force player to not be penalized&quot; code to attempt to fix matchmaking errors.<br>Fixed Open Homebrew Channel not being detected when exiting to the Homebrew Channel.<br>Fixed <span style="color:#000000;">GBA Peach Circuit</span> name in MKW Hack Pack v5.<br>Fixed flashing lights on SM64 Castle Grounds in MKW Hack Pack v3, v5 Open Beta and v5.<br>Reduced flashing lights on <span style="color:#000000;">Rainbow River 2</span> in MKW Hack Pack v5 Open Beta and v5.</td></tr><tr><th id="0R2"><div>3</div></th><td class="s1">v2.3.2</td><td class="s1">2026-11-22</td><td class="s1">Wine&#39;s CT Pack v4</td><td class="s1">Fixed a freeze on SMS Sirena Beach in Wine&#39;s CT Pack.</td></tr><tr><th id="0R3"><div>4</div></th><td class="s1">v2.3.1</td><td class="s1">2026-11-21</td><td class="s1">CORE</td><td class="s1">Fixed an issue where 1st place&#39;s finish time would not display online.<br>Fixed Mushroom Bug.<br>Added more codes to prevent freezes and improve the experience.<br>Updated speedometer to be more accurate.<br>Improved item probabilities for Random Items.</td></tr><tr><th id="0R4"><div>5</div></th><td class="s1">v2.3</td><td class="s1">2026-11-19</td><td class="s1">All packs<br>ISO Helper</td><td class="s1">Readded ability to reduce flashing lights on all packs.<br>Reduced flashing lights on more tracks.<br>Added Random Items and Mega TCs as friend room options.<br>Updated <span style="color:#000000;">GCN Sherbet Land</span> to v1.2b in CTGP Revolution v1.0.</td></tr><tr><th id="0R5"><div>6</div></th><td class="s2">v2.2.1</td><td class="s2">2026-11-15</td><td class="s2">CORE</td><td class="s2">Reverted Pulsar code, fixing bugs added in v2.1.<br>Kept some fixes from v2.1.</td></tr><tr><th id="0R6"><div>7</div></th><td class="s2">v2.2</td><td class="s2">2026-11-14</td><td class="s2">CTGP Revolution v1.0<br>CTGP Revolution v1.01<br>CTGP Revolution v1.02<br>MKW Hack Pack v3<br>MKW Hack Pack v4<br>MKW Hack Pack v5 Open Beta<br>MKW Hack Pack v5<br>MKW Hack Pack v6<br>Wine&#39;s CT Pack v4</td><td class="s2">Re-copied track files for MKW Hack Pack and Wine&#39;s CT Pack.<br>Made track names more accurate in MKW Hack Pack and Wine&#39;s CT Pack.<br>Temporarily removed ability to reduce flashing lights on MKW Hack Pack and Wine&#39;s CT Pack.<br>Fixed a freeze on <span style="color:#000000;">Love Circuit</span> in MKW Hack Pack v6.<br>Fixed a freeze on <span style="color:#000000;">Water Island</span> in CTGP Revolution v1.0.<br>Fixed broken speed and lap modifiers on <span style="color:#000000;">SNES Bowser Castle 1</span> and <span style="color:#000000;">SNES Bowser Castle 2</span> 2 in CTGP Revolution v1.02.<br>Made other minor fixes.</td></tr><tr><th id="0R7"><div>8</div></th><td class="s2">v2.1</td><td class="s2">2026-08-13</td><td class="s2">CORE<br>CTGP 2.8<br>CTGP 4.4<br>CTGP Revolution v1.0<br>CTGP Revolution v1.01<br>CTGP Revolution v1.02<br>CTGP Revolution v1.03.0016<br>CTGP Revolution v1.03.0054<br>CTGP Revolution v1.03.0072<br>CTGP Revolution v1.03.1000<br>CTGP Revolution v1.03.1020<br>CTGP Revolution v1.03.1038<br>CTGP Revolution v1.03.1054<br>CTGP Revolution v1.03.1066<br>CTGP Revolution v1.03.1074<br>Wine&#39;s CT Pack v4</td><td class="s2">Revised <span style="color:#000000;">Pulsar</span> code, fixing bugs.<br>Re-copied track files for all CTGP packs.<br>Made track names more accurate in all CTGP packs.<br>Temporarily removed the ability to reduce flashing lights on all CTGP packs.<br>Fixed <span style="color:#000000;">Factory Course</span> loading the wrong track.<br>Updated <span style="color:#000000;">Coldway</span> to reduce flashing lights.</td></tr><tr><th id="0R8"><div>9</div></th><td class="s2">v2.0.1</td><td class="s2">2025-12-21</td><td class="s2">CORE<br>CTGP 4.4<br>CTGP Revolution v1.0<br>CTGP Revolution v1.01<br>CTGP Revolution v1.02<br>CTGP Revolution v1.03.0016<br>CTGP Revolution v1.03.0054<br>CTGP Revolution v1.03.0072<br>CTGP Revolution v1.03.1000<br>CTGP Revolution v1.03.1020<br>CTGP Revolution v1.03.1038<br>CTGP Revolution v1.03.1054<br>CTGP Revolution v1.03.1066<br>CTGP Revolution v1.03.1074<br>MKW Hack Pack v4<br>Wine&#39;s CT Pack v4</td><td class="s2">Changed NewWFC regions to legit ones.<br>Updated several tracks to fix no lap counts.<br>Reverted versions of many tracks for accuracy and fixed endless respawn points on them.<br>Fixed flashing lights on <span style="color:#000000;">SM64 Castle Grounds</span>.<br>Fixed flickering boost panels on <span style="color:#000000;">Cookie Village</span> when viewing a ghost in Time Trials.</td></tr><tr><th id="0R9"><div>10</div></th><td class="s2">v2.0</td><td class="s2">2025-12-13</td><td class="s2">All packs<br>ISO Helper</td><td class="s2">Updated <span style="color:#000000;">Pulsar</span> to a modified version of v2.0.1.<br>Added <span style="color:#000000;">Countdown Mode</span>.<br>Added 200cc for offline VS and friend rooms.<br>Added CTGP Revolution <span style="color:#000000;">v1.03.0054</span> and <span style="color:#000000;">v1.03.1020</span>.<br>Changed CTGP Revolution <span style="color:#000000;">v1.03.1070</span> and <span style="color:#000000;">v1.03.1076</span> to <span style="color:#000000;">v1.03.1066</span> and <span style="color:#000000;">v1.03.1074</span>.<br>Fully moved servers to NewWFC.<br>Updated more tracks to reduce flashing lights.</td></tr><tr><th id="0R10"><div>11</div></th><td class="s2">v1.1.9</td><td class="s2">2025-11-23</td><td class="s2">CTGP Revolution v1.03.1038<br>CTGP Revolution v1.03.1054<br>CTGP Revolution v1.03.1070<br>CTGP Revolution v1.03.1076</td><td class="s2">Updated <span style="color:#000000;">Final Grounds</span> to v1.31.lpr in CTGP Revolution <span style="color:#000000;">v1.03.1054</span>.<br>Updated <span style="color:#000000;">Melody Sanctum</span> to reduce flashing lights.<br>Fixed author credits in CTGP Revolution v1.03.1054.</td></tr><tr><th id="0R11"><div>12</div></th><td class="s2">v1.1.8</td><td class="s2">2025-09-09</td><td class="s2">All packs<br>ISO Helper (New!)</td><td class="s2">Added ISO Helper.<br>Fixed XML errors preventing some text files from being used in CTGP.</td></tr><tr><th id="0R12"><div>13</div></th><td class="s2">v1.1.7</td><td class="s2">2025-08-20</td><td class="s2">CTGP 4.4<br>CTGP Revolution v1.0<br>CTGP Revolution v1.01</td><td class="s2">Fixed tracks with endless respawn points in CTGP 4.4, CTGP Revolution v1.0 and CTGP Revolution v1.01.</td></tr><tr><th id="0R13"><div>14</div></th><td class="s2">v1.1.6</td><td class="s2">2025-08-19</td><td class="s2">CTGP 2.8<br>CTGP 4.4<br>CTGP Revolution v1.0<br>CTGP Revolution v1.01<br>CTGP Revolution v1.02<br>CTGP Revolution v1.03.0016<br>CTGP Revolution v1.03.0072<br>CTGP Revolution v1.03.1000<br>CTGP Revolution v1.03.1038</td><td class="s2">Updated more tracks to reduce flashing lights.</td></tr><tr><th id="0R14"><div>15</div></th><td class="s2">v1.1.5</td><td class="s2">2025-08-17</td><td class="s2">CTGP Revolution v1.02<br>CTGP Revolution v1.03.0016<br>CTGP Revolution v1.03.0072</td><td class="s2">Fixed crash on <span style="color:#000000;">Volcanic Skyway 3</span> in CTGP Revolution v1.03.0016 and <span style="color:#000000;">v1.03.0072</span>.<br>Updated Volcanic Skyway 3 to v3.0.lpr1 in <span style="color:#000000;">CTGP Revolution v1.02</span>.</td></tr><tr><th id="0R15"><div>16</div></th><td class="s2">v1.1.4</td><td class="s2">2025-08-16</td><td class="s2">MKW Hack Pack v3<br>MKW Hack Pack v4</td><td class="s2">Updated <span style="color:#000000;">Mansion of Madness</span> to v1.2.lpr in MKW Hack Pack v3 and v4.<br>Added an option to restore flashing lights.</td></tr><tr><th id="0R16"><div>17</div></th><td class="s2">v1.1.3</td><td class="s2">2025-08-15</td><td class="s2">MKW Hack Pack v3<br>MKW Hack Pack v4</td><td class="s2">Updated Fishdom Island to v4.1-night.lpr in MKW Hack Pack v3 and v4.</td></tr><tr><th id="0R17"><div>18</div></th><td class="s2">v1.1.2</td><td class="s2">2025-08-13</td><td class="s2">All packs</td><td class="s2">Fixed NewWFC support.<br>Disabled Worldwides on NewWFC.<br>The Random option now only picks custom tracks.<br>Added option to enable Random picking Nintendo tracks offline.<br>Added error message that appears when connecting online if a server is not selected.</td></tr><tr><th id="0R18"><div>19</div></th><td class="s2">v1.1.1</td><td class="s2">2025-08-07</td><td class="s2">CORE<br>CTGP Revolution v1.03.0012<br>MKW Hack Pack v6<br>Wine&#39;s CT Pack</td><td class="s2">Changed <span style="color:#000000;">CTGP Revolution</span> <span style="color:#000000;">v1.03.0012</span> to <span style="color:#000000;">v1.03.0016</span>.<br>Fixed some track names in Wine&#39;s CT Pack.<br>Updated code to prepare for a future update.</td></tr><tr><th id="0R19"><div>20</div></th><td class="s2">v1.1</td><td class="s2">2025-08-05</td><td class="s2">CORE<br>Wine&#39;s CT Pack (New!)</td><td class="s2">Added <span style="color:#000000;">Wine&#39;s CT Pack</span>.<br>Disabled some more unneeded modifications in Pulsar.</td></tr><tr><th id="0R20"><div>21</div></th><td class="s2">v1.0.2</td><td class="s2">2025-07-30</td><td class="s2">CTGP Revolution v1.01<br>CTGP Revolution v1.02<br>CTGP Revolution v1.03.0012</td><td class="s2">Fixed an XML error preventing certain distributions from appearing in Riivolution.</td></tr><tr><th id="0R21"><div>22</div></th><td class="s2">v1.0.1</td><td class="s2">2025-06-03</td><td class="s2">All packs</td><td class="s2">Added NewWFC and separated option for custom servers.<br>Disabled Draggable Blue Shells in Worldwides.<br>Disabled displaying finish time instead of name on the results leaderboard.<br>Disabled some unneeded modifications in <span style="color:#000000;">Pulsar</span> conflicting with Race.szs edits.<br>Updated <span style="color:#000000;">Green Grassroad</span> to v1.0.lpr in <span style="color:#000000;">CTGP Revolution v1.0</span>.<br>Fixed name of <span style="color:#000000;">Codename: BIGBOX</span> in CTGP Revolution v1.0 and <span style="color:#000000;">v1.01</span>.</td></tr><tr><th id="0R22"><div>23</div></th><td class="s2">v1.0</td><td class="s2">2025-05-19</td><td class="s2"></td><td class="s2">First release</td></tr></tbody></table></div>
+	
+	</div>
 </body></html>
